@@ -1,0 +1,6 @@
+{
+  "name": "Indian MIDI",
+  "description": "Control real time music with a Indian MIDI controller.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
